@@ -52,14 +52,6 @@ jobs:
           - rockylinux/rockylinux:9.4
           - rockylinux/rockylinux:9.5
           - rockylinux/rockylinux:9.6
-<<<<<<< HEAD
-          - rockylinux:9
-          - fedora:29
-          - fedora:30
-          - fedora:31
-          - fedora:32
-          - fedora:33
-=======
           - rockylinux/rockylinux:9.7
           - rockylinux/rockylinux:9.8
           - rockylinux/rockylinux:9.9
@@ -67,7 +59,6 @@ jobs:
           - rockylinux/rockylinux:10.1
           - rockylinux/rockylinux:10.2
           - rockylinux/rockylinux:10.3
->>>>>>> fbfbfcd (feat: add tests on rockylinux 9.8, 9.9 and 10.3 (#152))
           - fedora:34
           - fedora:35
           - fedora:36
@@ -77,6 +68,10 @@ jobs:
           - fedora:40
           - fedora:41
           - fedora:42
+          - fedora:43
+          - fedora:44
+          - fedora:45
+          - fedora:46
     container:
       image: ${{ matrix.container }}
     steps:
