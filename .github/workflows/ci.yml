@@ -53,9 +53,12 @@ jobs:
           - rockylinux/rockylinux:9.5
           - rockylinux/rockylinux:9.6
           - rockylinux/rockylinux:9.7
+          - rockylinux/rockylinux:9.8
+          - rockylinux/rockylinux:9.9
           - rockylinux/rockylinux:10.0
           - rockylinux/rockylinux:10.1
           - rockylinux/rockylinux:10.2
+          - rockylinux/rockylinux:10.3
           - fedora:34
           - fedora:35
           - fedora:36
